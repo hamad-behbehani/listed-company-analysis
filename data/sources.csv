@@ -1,0 +1,23 @@
+id,company_id,title,url,published,retrieved
+MAW21,mawashi,Al Mawashi audited financial statements FY2021,https://assets.nicepagecdn.com/d6226150/6621840/files/yearly10Mar2022En.pdf,2022-03-10,2027-01-01
+MAW22,mawashi,Al Mawashi audited financial statements FY2022,https://assets.nicepagecdn.com/d6226150/6621840/files/yearly14Mar2023En.pdf,2023-03-13,2027-01-01
+MAW23,mawashi,Al Mawashi audited financial statements FY2023,https://assets.nicepagecdn.com/d6226150/6621840/files/yearly19Feb2024En.pdf,2024-02-19,2027-01-01
+MAW24,mawashi,Al Mawashi audited financial statements FY2024,https://assets.nicepagecdn.com/d6226150/6621840/files/yearly27mar2025en.pdf,2025-03-26,2027-01-01
+MAW25,mawashi,Al Mawashi audited financial statements FY2025,https://assets.nicepagecdn.com/d6226150/6621840/files/yearly30mar2026En.pdf,2026-03-29,2027-01-01
+ALM21,almarai,Almarai Annual Report 2021,https://almmedia.almarai.com/FinancialReports/Annual_Report_2021_EN419202633426AM.pdf,2022-01-23,2027-01-01
+ALM22,almarai,Almarai Annual Report 2022,https://almmedia.almarai.com/FinancialReports/Annual_Report_2022_EN419202633316AM.pdf,2023-01-22,2027-01-01
+ALM23,almarai,Almarai Annual Report 2023,https://almmedia.almarai.com/FinancialReports/Annual_Report_2023_EN419202633156AM.pdf,2024-01-21,2027-01-01
+ALM24,almarai,Almarai Annual Report 2024,https://almmedia.almarai.com/FinancialReports/Annual_Report_2024_EN418202680525AM.pdf,2025-01-19,2027-01-01
+ALM25,almarai,Almarai Integrated Annual Report 2025,https://almmedia.almarai.com/FinancialReports/Annual_Report_2025_EN419202633053AM.pdf,2026-01-19,2027-01-01
+AGT21,agthia,Agthia Group audited financial statements FY2021,https://www.agthia.com/sites/default/files/2026-04/FY%202021%20-%20Audited%20Financial%20Statements_EN.pdf,2022-03-07,2027-01-01
+AGT22,agthia,Agthia Group audited financial statements FY2022,https://www.agthia.com/sites/default/files/2026-04/FY%202022%20-%20Audited%20Financial%20Statements_EN.pdf,2023-03-07,2027-01-01
+AGT24,agthia,Agthia Group audited financial statements FY2024,https://www.agthia.com/sites/default/files/2026-04/FY%202024%20-%20Audited%20Financial%20Statements_EN.pdf,2025-02-26,2027-01-01
+AGT25,agthia,Agthia Group audited financial statements FY2025,https://www.agthia.com/sites/default/files/2026-04/FY%202025%20-%20Audited%20Financial%20Statements_EN.pdf,2026-03-03,2027-01-01
+TSN22,tyson,Tyson Foods Form 10-K FY2022,https://s203.q4cdn.com/483587180/files/doc_financials/2022/q4/TSN-2022-10K-FINAL.pdf,2022-11-14,2027-01-01
+TSN23,tyson,Tyson Foods Form 10-K FY2023,https://s203.q4cdn.com/483587180/files/doc_financials/annual/2023/tsn-2023-10k-final.pdf,2023-11-13,2027-01-01
+TSN25,tyson,Tyson Foods Form 10-K FY2025,https://s203.q4cdn.com/483587180/files/doc_financials/2025/ar/TSN-FY25-10K.pdf,2025-11-10,2027-01-01
+TSN26,tyson,Tyson Foods Form 10-K FY2026,https://s203.q4cdn.com/483587180/files/doc_downloads/2026/Nov/TSN-2026-10K-11.pdf,2026-11-16,2027-01-01
+ENR00,enron,"Enron Corp. Form 10-K FY2000, filed 2 April 2001 (US Department of Justice trial exhibit 4636)",https://www.justice.gov/archive/enron/exhibit/03-28-p1/BBC-0001/OCR/4636.001.TXT,2001-02-23,2027-01-01
+MAW26Q3,mawashi,"Al Mawashi reviewed interim statements, nine months to 30 September 2026",https://assets.nicepagecdn.com/d6226150/6621840/files/Livestock30Sep2026EN.pdf,,2027-01-01
+AGT26Q3,agthia,Agthia 9M 2026 Management Discussion & Analysis,https://www.agthia.com/sites/default/files/2026-11/9M%202026%20-%20Management%20Discussion%20%26%20Analysis_EN.pdf,2026-11-04,2027-01-01
+AGT23,agthia,Agthia Group audited financial statements FY2023 (file on the company site is cut off; used only for the audit opinion),https://www.agthia.com/sites/default/files/2026-04/FY%202023%20-%20Audited%20Financial%20Statements_EN.pdf,2024-03-05,2027-01-01

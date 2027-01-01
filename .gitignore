@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+.env
+
+# Filings are not redistributed: links are in data/sources.csv
+raw/
+
+# Private notes
+docs/

@@ -1,0 +1,61 @@
+company_id,axis,topic,judgement,evidence,source_id,page,score
+mawashi,governance,Audit opinion,"Unmodified in all five years, but the FY2025 report adds a legal non-compliance paragraph.",The auditor reports that the annual general meeting was not called within the period set by Article 206 of the Companies Law.,MAW25,PDF p.8,50
+mawashi,governance,Auditor change,No change. PwC signed all five years.,Same firm in the reports dated 10 Mar 2022 to 29 Mar 2026. Ask about partner rotation and independence safeguards.,MAW25,PDF p.4-8,80
+mawashi,governance,Publication timing,Latest in the group: about 88 days after year-end.,FY2025 report is dated 29 March 2026; the FY2023 report was signed on 19 February 2024 (MAW23).,MAW25,PDF p.8,40
+mawashi,governance,Prior-year figures changed,"FY2020 expenses were restated between lines, FY2022 operating cash flow was re-presented, and an adjustment sign in FY2021 was corrected.","The FY2020 income statement column is marked Restated in the FY2021 report: KD 687,668 was moved from general expenses to impairment of financial assets, with no effect on profit (MAW21, PDF p.9, 50). FY2022 CFO moved from KD -579,748 (MAW22) to KD 138,612 when interest paid went to financing. In FY2021 an impairment charge was deducted instead of added back, with the offset in receivables, so the CFO total did not change.",MAW23,PDF p.12,40
+mawashi,governance,Related parties,Small: mostly key management pay.,"Key management compensation was KD 435,854 in FY2025.",MAW25,PDF p.57,90
+almarai,governance,Audit opinion,"Unmodified in all five years, no compliance paragraph found.",FY2025 key audit matters are goodwill and the Pure Beverages acquisition.,ALM25,PDF p.152-153,100
+almarai,governance,Auditor change,One change: PwC to KPMG from FY2023.,A single change in five years is a normal rotation pattern. The stated reason was not found in the filings read.,ALM23,PDF p.130-132,80
+almarai,governance,Publication timing,Fastest in the group: 19 days after year-end.,FY2025 report is dated 19 January 2026.,ALM25,PDF p.152-155,100
+almarai,governance,Prior-year figures changed,Immaterial re-presentation only.,FY2022 operating cash flow changed by about SAR 0.3m in the FY2023 report.,ALM23,PDF p.137,90
+almarai,governance,Related parties,Material commercial dealings with companies linked to directors.,"Transactions in 2025 include Panda Retail SAR 1,131.5m, Al Othaim Markets SAR 860.5m and Arabian Shield Insurance SAR 222.1m. They are disclosed as being at prevailing commercial terms.",ALM25,PDF p.142-143,60
+agthia,governance,Audit opinion,Unmodified in all five years.,Goodwill is the recurring key audit matter.,AGT25,PDF p.6,100
+agthia,governance,Auditor change,One change: Deloitte to EY from FY2024.,The change is a year before the profit fall of FY2025. The stated reason was not found in the filings read.,AGT24,PDF p.3,70
+agthia,governance,Publication timing,About 62 days after year-end.,FY2025 report is dated 3 March 2026.,AGT25,PDF p.5-9,70
+agthia,governance,Prior-year figures changed,FY2021 balance sheet re-presented; FY2025 comparatives reclassified.,"FY2021 total assets moved from AED 6,389m to AED 6,325m after purchase price allocations were finalised, which IFRS 3 allows. Reclassifications are explained in note 38.",AGT22,PDF p.8-9,60
+agthia,governance,Related parties,Modest sales to related parties; one state-linked shareholder holds 62.9%.,Related-party sales were AED 30.7m in 2025 (68.7m in 2024).,AGT25,"PDF p.16, 43-44",80
+tyson,governance,Audit opinion,"Unmodified, with an integrated opinion on internal control.",Critical audit matter: goodwill of the Prepared Foods unit.,TSN26,PDF p.95,100
+tyson,governance,Auditor change,No change. PwC has served since 2009.,Long tenure is common in the US but is a fair independence question.,TSN26,PDF p.95,75
+tyson,governance,Publication timing,About 44 days after year-end.,FY2026 ended 3 October 2026; the report is dated 16 November 2026.,TSN26,PDF p.95,90
+tyson,governance,Prior-year figures changed,Segment figures recast; no change above 1% in the group totals used here.,Prior-period segment operating income was recast for a new presentation of amortisation.,TSN26,PDF p.25,85
+tyson,governance,Related parties,Family control through two share classes.,The Tyson Limited Partnership holds about 72.4% of votes; some facilities are leased from related parties.,TSN26,"PDF p.17, 88",50
+mawashi,strategy,Porter: rivalry,High rivalry.,Management cites increased competition in sourcing markets. Gross margin was 9.3% in FY2025 against 31.2% at Almarai.,MAW26Q3,PDF p.12,25
+mawashi,strategy,Porter: supplier power,High: livestock is imported and supply was constrained.,"9M 2026 revenue fell about 32%, which management links to supply constraints and procurement cost.",MAW26Q3,PDF p.12,10
+mawashi,strategy,Porter: buyer power,High: a staple with little room to raise prices.,An old subsidy claim rests on selling livestock at cost plus a 15% margin under a Council of Ministers resolution.,MAW24,PDF p.43,25
+mawashi,strategy,Porter: new entrants,"Moderate barrier, now weaker.",The specialised fleet was a barrier; vessel Al Messilah was sold in January 2026.,MAW25,"PDF p.43, 60",45
+mawashi,strategy,Porter: substitutes,High: chilled and frozen meat replace live animals.,"The ministerial decree itself covers live, chilled and frozen sheep as alternatives.",MAW24,PDF p.43,25
+mawashi,strategy,Strategic position,Neither clear cost leadership nor differentiation.,"SG&A was 17.9% of revenue against a gross margin of 9.3% in FY2025, so the cost base is heavier than the margin supports.",MAW25,"PDF p.10, 54",20
+almarai,strategy,Porter: rivalry,"Moderate: strong share, with price competition in poultry.",Report describes intense competition through lowered pricing in GCC poultry.,ALM25,PDF p.57,50
+almarai,strategy,Porter: supplier power,"Moderate: reduced by vertical integration, still exposed to fuel and feed.",Calls itself the world's largest vertically integrated dairy company; a significant diesel price rise raised transport cost.,ALM25,"PDF p.7, 45",55
+almarai,strategy,Porter: buyer power,Moderate: large retailers matter.,"Two retail chains linked to directors account for about SAR 1,992m of transactions.",ALM25,PDF p.142,50
+almarai,strategy,Porter: new entrants,"Low threat: scale, farms and cold chain are costly to copy.","Property, plant and equipment of SAR 26.1bn.",ALM25,PDF p.161,85
+almarai,strategy,Porter: substitutes,Low to moderate.,Fresh staples hold share; juice faces healthier alternatives.,ALM25,PDF p.49-50,65
+almarai,strategy,Strategic position,"Differentiation by brand and quality, supported by scale.","Number one shares: fresh milk 67.5%, laban 68.2%, sliced bread 67.4%, whole chicken 33.0%. Gross margin 31.2%.",ALM25,"PDF p.44, 51, 55",90
+agthia,strategy,Porter: rivalry,"High in water, snacks and protein.",Snacks moved from a segment profit of AED 62.5m to a loss of AED 82.9m in one year.,AGT25,PDF p.58,30
+agthia,strategy,Porter: supplier power,Moderate to high.,"Higher procurement, logistics and distribution costs are passing into the cost base in 2026.",AGT26Q3,PDF p.4,40
+agthia,strategy,Porter: buyer power,High: customers are paying slowly.,Impairment of trade receivables was AED 77.0m and write-offs AED 92.5m in FY2025.,AGT25,PDF p.41,30
+agthia,strategy,Porter: new entrants,Moderate.,"Brands and distribution help, but water, dates and snacks need less capital than dairy.",AGT25,"PDF p.16, 58",50
+agthia,strategy,Porter: substitutes,Moderate.,"A wide basket (water, flour, protein, snacks) spreads the risk across categories.",AGT25,PDF p.58,50
+agthia,strategy,Strategic position,Growth by acquisition; differentiation differs by brand.,"Goodwill of AED 1,913m across 12 units (AGT25, PDF p.38). Abu Auf gained share in Egyptian ground coffee (12.5%).",AGT26Q3,PDF p.5,50
+tyson,strategy,Porter: rivalry,High: commodity protein with price competition.,The 10-K calls the industry intensely competitive and says it may have to cut prices.,TSN26,PDF p.10,30
+tyson,strategy,Porter: supplier power,High in beef now.,Limited supply of market-ready cattle; beef segment margin was -5.6%.,TSN26,PDF p.26,20
+tyson,strategy,Porter: buyer power,High: one customer is a fifth of sales.,Walmart was 19.0% of FY2026 sales.,TSN26,PDF p.6,25
+tyson,strategy,Porter: new entrants,Low threat: national processing network.,Integrated chicken chain from breeding stock to processing and a national distribution system.,TSN26,PDF p.6,80
+tyson,strategy,Porter: substitutes,Moderate.,"Consumers can switch between proteins, but the group sells beef, pork and chicken.",TSN26,"PDF p.9, 26",50
+tyson,strategy,Strategic position,"Scale and cost focus in fresh meat, differentiation in Prepared Foods.","Segment margins: Prepared Foods 12.6%, Chicken 10.0%, Beef -5.6%.",TSN26,PDF p.26,65
+mawashi,strategy,SWOT: Strength,"Liquidity improved in 2026: the overdraft fell from KD 9.9m to KD 3,471.","Liquidity improved in 2026: the overdraft fell from KD 9.9m to KD 3,471.",MAW26Q3,PDF p.18,
+mawashi,strategy,SWOT: Weakness,Four operating losses in five years; accumulated losses of KD 20.7m at end-2025.,Four operating losses in five years; accumulated losses of KD 20.7m at end-2025.,MAW25,PDF p.16,
+mawashi,strategy,SWOT: Opportunity,Lower idle-fleet cost after the vessel sale.,Lower idle-fleet cost after the vessel sale.,MAW25,PDF p.60,
+mawashi,strategy,SWOT: Threat,Regional conflict and livestock supply disruption.,Regional conflict and livestock supply disruption.,MAW26Q3,PDF p.12,
+almarai,strategy,SWOT: Strength,Category leadership and SAR 5.5bn of operating cash flow.,Category leadership and SAR 5.5bn of operating cash flow.,ALM25,"PDF p.44, 165",
+almarai,strategy,SWOT: Weakness,Free cash flow turned negative in FY2025 as capex reached SAR 5.1bn.,Free cash flow turned negative in FY2025 as capex reached SAR 5.1bn.,ALM25,PDF p.165,
+almarai,strategy,SWOT: Opportunity,Poultry expansion and beverages through Pure Beverages.,Poultry expansion and beverages through Pure Beverages.,ALM25,"PDF p.10, 153",
+almarai,strategy,SWOT: Threat,"Fuel and logistics cost, and poultry price pressure.","Fuel and logistics cost, and poultry price pressure.",ALM25,"PDF p.45, 57",
+agthia,strategy,SWOT: Strength,Broad food basket with a stable state-linked shareholder.,Broad food basket with a stable state-linked shareholder.,AGT25,"PDF p.16, 58",
+agthia,strategy,SWOT: Weakness,"Net profit fell 69% in FY2025, with a loss in Snacks.","Net profit fell 69% in FY2025, with a loss in Snacks.",AGT25,"PDF p.10, 58",
+agthia,strategy,SWOT: Opportunity,Abu Auf growth in Egypt and food-security supply work.,Abu Auf growth in Egypt and food-security supply work.,AGT26Q3,PDF p.3-5,
+agthia,strategy,SWOT: Threat,Egyptian and Turkish currency exposure on acquired units.,Egyptian and Turkish currency exposure on acquired units.,AGT25,PDF p.56,
+tyson,strategy,SWOT: Strength,"Scale, and Prepared Foods earning 12.6%.","Scale, and Prepared Foods earning 12.6%.",TSN26,PDF p.26,
+tyson,strategy,SWOT: Weakness,Group operating margin of 1.9%.,Group operating margin of 1.9%.,TSN26,PDF p.26,
+tyson,strategy,SWOT: Opportunity,Network optimisation plan.,Network optimisation plan.,TSN26,PDF p.26,
+tyson,strategy,SWOT: Threat,Cattle shortage and antitrust claims.,Cattle shortage and antitrust claims.,TSN26,"PDF p.26, 41",

@@ -1,0 +1,6 @@
+id,name,country,exchange,ticker,currency,gaap,fiscal_year_end,tax_regime,role
+mawashi,Livestock Transport & Trading Co. (Al Mawashi),Kuwait,Boursa Kuwait,CATTL,KWD,IFRS,31 December,"Kuwait: KFAS 1%, Zakat 1%, National Labour Support Tax 2.5% of adjusted profit; foreign units pay local tax",core
+almarai,Almarai Company,Saudi Arabia,Saudi Exchange (Tadawul),2280,SAR,IFRS,31 December,"Saudi Arabia: Zakat on the Saudi/GCC-owned share, income tax on the foreign-owned share and abroad",core
+agthia,Agthia Group PJSC,United Arab Emirates,Abu Dhabi Securities Exchange,AGTHIA,AED,IFRS,31 December,"UAE corporate tax 9% from 2024 (15% top-up tax for large groups from 2025); Egypt 22.5%",core
+tyson,"Tyson Foods, Inc.",United States,New York Stock Exchange,TSN,USD,US GAAP,Saturday closest to 30 September,"US federal 21% plus state income taxes",comparator
+enron,Enron Corp.,United States,New York Stock Exchange (until Jan 2002),ENE,USD,US GAAP,31 December,US federal and state income taxes,indicator_test

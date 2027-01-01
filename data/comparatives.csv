@@ -1,0 +1,446 @@
+company_id,fiscal_year,item,value,source_id,page,note
+agthia,2020,capex,71083000,AGT21,PDF p.19,"Property, plant and equipment"
+agthia,2020,cash,775509000,AGT21,PDF p.13,Includes fixed deposits
+agthia,2020,cfo,303777000,AGT21,PDF p.19,
+agthia,2020,cogs,1420616000,AGT21,PDF p.15,
+agthia,2020,current_assets,1662151000,AGT21,PDF p.13,
+agthia,2020,current_liabilities,840533000,AGT21,PDF p.14,
+agthia,2020,dep_total,136244000,AGT21,PDF p.19,Depreciation and amortisation
+agthia,2020,depreciation,107999000,AGT21,PDF p.19,PP&E only
+agthia,2020,ebit,32773000,AGT21,PDF p.15,Operating profit as reported
+agthia,2020,equity,1928171000,AGT21,PDF p.14,Including non-controlling interests
+agthia,2020,finance_cost,17353000,AGT21,PDF p.15,Finance expense as reported
+agthia,2020,gross_profit,640600000,AGT21,PDF p.15,As printed
+agthia,2020,interest_paid_fin,14692000,AGT21,PDF p.20,Interest classified as financing
+agthia,2020,inventories,346014000,AGT21,PDF p.13,
+agthia,2020,long_term_debt,290742000,AGT21,PDF p.14,Includes lease liabilities (IFRS 16)
+agthia,2020,nci,29662000,AGT21,PDF p.14,
+agthia,2020,net_income,35521000,AGT21,PDF p.15,Including non-controlling interests
+agthia,2020,ppe,1049990000,AGT21,PDF p.13,Excludes right-of-use assets
+agthia,2020,receivables,527769000,AGT21,PDF p.13,Trade and other receivables
+agthia,2020,retained_earnings,1157104000,AGT21,PDF p.14,
+agthia,2020,revenue,2061216000,AGT21,PDF p.15,
+agthia,2020,sga,591154000,AGT21,PDF p.15,Selling and distribution + general and administrative
+agthia,2020,short_term_debt,317537000,AGT21,PDF p.14,Includes lease liabilities
+agthia,2020,total_assets,3140671000,AGT21,PDF p.13,
+agthia,2020,total_liabilities,1212500000,AGT21,PDF p.14,
+agthia,2021,capex,134204000,AGT22,PDF p.14,"Property, plant and equipment"
+agthia,2021,cash,1123257000,AGT22,PDF p.8,Includes fixed deposits
+agthia,2021,cfo,497846000,AGT22,PDF p.14,
+agthia,2021,cogs,2110937000,AGT22,PDF p.10,
+agthia,2021,current_assets,2672502000,AGT22,PDF p.8,
+agthia,2021,current_liabilities,1491308000,AGT22,PDF p.9,"Scanned page, read by eye"
+agthia,2021,dep_total,200133000,AGT22,PDF p.14,Depreciation and amortisation
+agthia,2021,depreciation,151930000,AGT22,PDF p.14,PP&E only
+agthia,2021,ebit,255226000,AGT22,PDF p.10,Operating profit as reported
+agthia,2021,equity,2969397000,AGT22,PDF p.9,"Scanned page, read by eye"
+agthia,2021,finance_cost,20855000,AGT22,PDF p.10,Finance expense as reported
+agthia,2021,gross_profit,956677000,AGT22,PDF p.10,As printed
+agthia,2021,interest_paid_fin,13048000,AGT22,PDF p.15,Interest classified as financing
+agthia,2021,inventories,708241000,AGT22,PDF p.8,
+agthia,2021,long_term_debt,1711060000,AGT22,PDF p.9,"Scanned page, read by eye"
+agthia,2021,nci,209504000,AGT22,PDF p.9,"Scanned page, read by eye"
+agthia,2021,net_income,231205000,AGT22,PDF p.10,Including non-controlling interests
+agthia,2021,ppe,1500436000,AGT22,PDF p.8,Excludes right-of-use assets
+agthia,2021,receivables,815943000,AGT22,PDF p.8,Trade and other receivables
+agthia,2021,retained_earnings,1166698000,AGT22,PDF p.9,"Scanned page, read by eye"
+agthia,2021,revenue,3067614000,AGT22,PDF p.10,
+agthia,2021,sga,720038000,AGT22,PDF p.10,Selling and distribution + general and administrative
+agthia,2021,short_term_debt,455316000,AGT22,PDF p.9,"Scanned page, read by eye"
+agthia,2021,total_assets,6324522000,AGT22,PDF p.8,
+agthia,2021,total_liabilities,3355125000,AGT22,PDF p.9,"Scanned page, read by eye"
+agthia,2023,capex,218329000,AGT24,PDF p.15,"Property, plant and equipment"
+agthia,2023,cash,629958000,AGT24,PDF p.9,Includes fixed deposits
+agthia,2023,cfo,1018217000,AGT24,PDF p.15,
+agthia,2023,cogs,3200212000,AGT24,PDF p.11,
+agthia,2023,current_assets,2641735000,AGT24,PDF p.9,
+agthia,2023,current_liabilities,1972589000,AGT24,PDF p.10,"Scanned page, read by eye"
+agthia,2023,dep_total,228585000,AGT24,PDF p.15,Depreciation and amortisation
+agthia,2023,depreciation,171072000,AGT24,PDF p.15,PP&E only
+agthia,2023,ebit,465137000,AGT24,PDF p.11,Operating profit as reported
+agthia,2023,equity,3193547000,AGT24,PDF p.10,"Scanned page, read by eye"
+agthia,2023,finance_cost,112883000,AGT24,PDF p.11,Finance expense as reported
+agthia,2023,gross_profit,1360998000,AGT24,PDF p.11,As printed
+agthia,2023,interest_paid_fin,109506000,AGT24,PDF p.16,Interest classified as financing
+agthia,2023,inventories,926834000,AGT24,PDF p.9,
+agthia,2023,long_term_debt,1304729000,AGT24,PDF p.10,"Scanned page, read by eye"
+agthia,2023,nci,283770000,AGT24,PDF p.10,"Scanned page, read by eye"
+agthia,2023,net_income,299576000,AGT24,PDF p.11,Including non-controlling interests
+agthia,2023,ppe,1460821000,AGT24,PDF p.9,Excludes right-of-use assets
+agthia,2023,receivables,1069801000,AGT24,PDF p.9,Trade and other receivables
+agthia,2023,retained_earnings,1374609000,AGT24,PDF p.10,"Scanned page, read by eye"
+agthia,2023,revenue,4561210000,AGT24,PDF p.11,
+agthia,2023,sga,931192000,AGT24,PDF p.11,Selling and distribution + general and administrative
+agthia,2023,short_term_debt,353822000,AGT24,PDF p.10,"Scanned page, read by eye"
+agthia,2023,total_assets,6640312000,AGT24,PDF p.9,
+agthia,2023,total_liabilities,3446765000,AGT24,PDF p.10,"Scanned page, read by eye"
+agthia,2024,capex,193706000,AGT25,PDF p.14,"Property, plant and equipment"
+agthia,2024,cash,672691000,AGT25,PDF p.8,Includes fixed deposits
+agthia,2024,cfo,656018000,AGT25,PDF p.14,
+agthia,2024,cogs,3448429000,AGT25,PDF p.10,
+agthia,2024,current_assets,2631961000,AGT25,PDF p.8,
+agthia,2024,current_liabilities,1854533000,AGT25,PDF p.9,
+agthia,2024,dep_total,223151000,AGT25,PDF p.14,Depreciation and amortisation
+agthia,2024,depreciation,166076000,AGT25,PDF p.14,PP&E only
+agthia,2024,ebit,444213000,AGT25,PDF p.10,Operating profit as reported
+agthia,2024,equity,2993228000,AGT25,PDF p.9,Including non-controlling interests
+agthia,2024,finance_cost,81293000,AGT25,PDF p.10,Finance expense as reported
+agthia,2024,gross_profit,1466215000,AGT25,PDF p.10,As printed
+agthia,2024,interest_paid_fin,85476000,AGT25,PDF p.15,Interest classified as financing
+agthia,2024,inventories,925505000,AGT25,PDF p.8,
+agthia,2024,long_term_debt,1583604000,AGT25,PDF p.9,Includes lease liabilities (IFRS 16)
+agthia,2024,nci,168604000,AGT25,PDF p.9,
+agthia,2024,net_income,321834000,AGT25,PDF p.10,Including non-controlling interests
+agthia,2024,ppe,1428985000,AGT25,PDF p.8,Excludes right-of-use assets
+agthia,2024,receivables,1003593000,AGT25,PDF p.8,Trade and other receivables
+agthia,2024,retained_earnings,1346033000,AGT25,PDF p.9,
+agthia,2024,revenue,4914644000,AGT25,PDF p.10,
+agthia,2024,sga,1061153000,AGT25,PDF p.10,Selling and distribution + general and administrative
+agthia,2024,short_term_debt,215037000,AGT25,PDF p.9,Includes lease liabilities
+agthia,2024,total_assets,6603679000,AGT25,PDF p.8,
+agthia,2024,total_liabilities,3610451000,AGT25,PDF p.9,
+almarai,2020,capex,1498722000,ALM21,PDF p.129,PP&E + intangibles + biological assets net of herd disposals
+almarai,2020,cash,503510000,ALM21,PDF p.125,
+almarai,2020,cfo,4203052000,ALM21,PDF p.129,
+almarai,2020,cogs,9821440000,ALM21,PDF p.126,Includes depreciation and biological-asset costs
+almarai,2020,current_assets,7289457000,ALM21,PDF p.125,
+almarai,2020,current_liabilities,4675443000,ALM21,PDF p.125,
+almarai,2020,dep_total,2135531000,ALM21,PDF p.129,All depreciation and amortisation including biological assets
+almarai,2020,depreciation,1600408000,ALM21,PDF p.129,PP&E only
+almarai,2020,ebit,2522334000,ALM21,PDF p.126,Operating profit as reported
+almarai,2020,equity,16233679000,ALM21,PDF p.125,Including non-controlling interests
+almarai,2020,finance_cost,482410000,ALM21,PDF p.176,Gross interest before income and capitalisation
+almarai,2020,gross_profit,5535508000,ALM21,PDF p.126,As printed
+almarai,2020,interest_paid_fin,484946000,ALM21,PDF p.129,Interest classified as financing
+almarai,2020,inventories,4705364000,ALM21,PDF p.125,
+almarai,2020,long_term_debt,10419935000,ALM21,PDF p.125,Includes lease liabilities (IFRS 16)
+almarai,2020,nci,546771000,ALM21,PDF p.125,
+almarai,2020,net_income,1935556000,ALM21,PDF p.126,Including non-controlling interests
+almarai,2020,ppe,21112904000,ALM21,PDF p.125,Excludes right-of-use and biological assets
+almarai,2020,receivables,1936341000,ALM21,PDF p.125,"Trade receivables, prepayments and other receivables"
+almarai,2020,retained_earnings,4608458000,ALM21,PDF p.125,
+almarai,2020,revenue,15356948000,ALM21,PDF p.126,
+almarai,2020,sga,2910269000,ALM21,PDF p.126,Selling and distribution + general and administration
+almarai,2020,short_term_debt,1258034000,ALM21,PDF p.125,Includes overdraft and lease liabilities
+almarai,2020,total_assets,32344306000,ALM21,PDF p.125,
+almarai,2020,total_liabilities,16110627000,ALM21,PDF p.125,
+almarai,2021,capex,1716420000,ALM22,PDF p.135,PP&E + intangibles + biological assets net of herd disposals
+almarai,2021,cash,580913000,ALM22,PDF p.131,
+almarai,2021,cfo,4915005000,ALM22,PDF p.135,
+almarai,2021,cogs,10790450000,ALM22,PDF p.132,Includes depreciation and biological-asset costs
+almarai,2021,current_assets,7102185000,ALM22,PDF p.131,
+almarai,2021,current_liabilities,6624045000,ALM22,PDF p.131,
+almarai,2021,dep_total,2165285000,ALM22,PDF p.135,All depreciation and amortisation including biological assets
+almarai,2021,depreciation,1608569000,ALM22,PDF p.135,PP&E only
+almarai,2021,ebit,2014854000,ALM22,PDF p.132,Operating profit as reported
+almarai,2021,equity,16618413000,ALM22,PDF p.131,Including non-controlling interests
+almarai,2021,finance_cost,375156000,ALM22,PDF p.180,Gross interest before income and capitalisation
+almarai,2021,gross_profit,5059270000,ALM22,PDF p.132,As printed
+almarai,2021,interest_paid_fin,356815000,ALM22,PDF p.135,Interest classified as financing
+almarai,2021,inventories,4353596000,ALM22,PDF p.131,
+almarai,2021,long_term_debt,7432674000,ALM22,PDF p.131,Includes lease liabilities (IFRS 16)
+almarai,2021,nci,498919000,ALM22,PDF p.131,
+almarai,2021,net_income,1579436000,ALM22,PDF p.132,Including non-controlling interests
+almarai,2021,ppe,20873448000,ALM22,PDF p.131,Excludes right-of-use and biological assets
+almarai,2021,receivables,1991205000,ALM22,PDF p.131,"Trade receivables, prepayments and other receivables"
+almarai,2021,retained_earnings,5031770000,ALM22,PDF p.131,
+almarai,2021,revenue,15849720000,ALM22,PDF p.132,
+almarai,2021,sga,2947008000,ALM22,PDF p.132,Selling and distribution + general and administration
+almarai,2021,short_term_debt,2790703000,ALM22,PDF p.131,Includes overdraft and lease liabilities
+almarai,2021,total_assets,31754302000,ALM22,PDF p.131,
+almarai,2021,total_liabilities,15135889000,ALM22,PDF p.131,
+almarai,2022,capex,1995762000,ALM23,PDF p.137,PP&E + intangibles + biological assets net of herd disposals
+almarai,2022,cash,546916000,ALM23,PDF p.133,
+almarai,2022,cfo,3829649000,ALM23,PDF p.137,
+almarai,2022,cogs,13098035000,ALM23,PDF p.134,Includes depreciation and biological-asset costs
+almarai,2022,current_assets,8126512000,ALM23,PDF p.133,
+almarai,2022,current_liabilities,5083452000,ALM23,PDF p.133,
+almarai,2022,dep_total,2412943000,ALM23,PDF p.137,All depreciation and amortisation including biological assets
+almarai,2022,depreciation,1752245000,ALM23,PDF p.137,PP&E only
+almarai,2022,ebit,2276332000,ALM23,PDF p.134,Operating profit as reported
+almarai,2022,equity,16982865000,ALM23,PDF p.133,Including non-controlling interests
+almarai,2022,finance_cost,449715000,ALM23,PDF p.180,Gross interest before income and capitalisation
+almarai,2022,gross_profit,5624223000,ALM23,PDF p.134,As printed
+almarai,2022,interest_paid_fin,445316000,ALM23,PDF p.137,Interest classified as financing
+almarai,2022,inventories,5237136000,ALM23,PDF p.133,
+almarai,2022,long_term_debt,8840682000,ALM23,PDF p.133,Includes lease liabilities (IFRS 16)
+almarai,2022,nci,311505000,ALM23,PDF p.133,
+almarai,2022,net_income,1778138000,ALM23,PDF p.134,Including non-controlling interests
+almarai,2022,ppe,20114537000,ALM23,PDF p.133,Excludes right-of-use and biological assets
+almarai,2022,receivables,2156142000,ALM23,PDF p.133,"Trade receivables, prepayments and other receivables"
+almarai,2022,retained_earnings,5586110000,ALM23,PDF p.133,
+almarai,2022,revenue,18722258000,ALM23,PDF p.134,
+almarai,2022,sga,3168232000,ALM23,PDF p.134,Selling and distribution + general and administration
+almarai,2022,short_term_debt,1227311000,ALM23,PDF p.133,Includes overdraft and lease liabilities
+almarai,2022,total_assets,32073970000,ALM23,PDF p.133,
+almarai,2022,total_liabilities,15091105000,ALM23,PDF p.133,
+almarai,2023,capex,3397312000,ALM24,PDF p.144,PP&E + intangibles + biological assets net of herd disposals
+almarai,2023,cash,666336000,ALM24,PDF p.140,
+almarai,2023,cfo,4482626000,ALM24,PDF p.144,
+almarai,2023,cogs,13524295000,ALM24,PDF p.141,Includes depreciation and biological-asset costs
+almarai,2023,current_assets,11455071000,ALM24,PDF p.140,
+almarai,2023,current_liabilities,8186689000,ALM24,PDF p.140,
+almarai,2023,dep_total,2461572000,ALM24,PDF p.144,All depreciation and amortisation including biological assets
+almarai,2023,depreciation,1711751000,ALM24,PDF p.144,PP&E only
+almarai,2023,ebit,2693888000,ALM24,PDF p.141,Operating profit as reported
+almarai,2023,equity,17808825000,ALM24,PDF p.140,Including non-controlling interests
+almarai,2023,finance_cost,638297000,ALM24,PDF p.189,Gross interest before income and capitalisation
+almarai,2023,gross_profit,6051290000,ALM24,PDF p.141,As printed
+almarai,2023,interest_paid_fin,574407000,ALM24,PDF p.144,Interest classified as financing
+almarai,2023,inventories,6148189000,ALM24,PDF p.140,
+almarai,2023,long_term_debt,8868282000,ALM24,PDF p.140,Includes lease liabilities (IFRS 16)
+almarai,2023,nci,11106000,ALM24,PDF p.140,
+almarai,2023,net_income,2051529000,ALM24,PDF p.141,Including non-controlling interests
+almarai,2023,ppe,20807810000,ALM24,PDF p.140,Excludes right-of-use and biological assets
+almarai,2023,receivables,2564646000,ALM24,PDF p.140,"Trade receivables, prepayments and other receivables"
+almarai,2023,retained_earnings,6403231000,ALM24,PDF p.140,
+almarai,2023,revenue,19575585000,ALM24,PDF p.141,
+almarai,2023,sga,3258768000,ALM24,PDF p.141,Selling and distribution + general and administration
+almarai,2023,short_term_debt,3610751000,ALM24,PDF p.140,Includes overdraft and lease liabilities
+almarai,2023,total_assets,36194015000,ALM24,PDF p.140,
+almarai,2023,total_liabilities,18385190000,ALM24,PDF p.140,
+almarai,2024,capex,4419913000,ALM25,PDF p.165,PP&E + intangibles + biological assets net of herd disposals
+almarai,2024,cash,528214000,ALM25,PDF p.156,
+almarai,2024,cfo,6028482000,ALM25,PDF p.165,
+almarai,2024,cogs,14315460000,ALM25,PDF p.159,Includes depreciation and biological-asset costs
+almarai,2024,current_assets,8784170000,ALM25,PDF p.156,
+almarai,2024,current_liabilities,5838638000,ALM25,PDF p.158,
+almarai,2024,dep_total,2439876000,ALM25,PDF p.164,All depreciation and amortisation including biological assets
+almarai,2024,depreciation,1688316000,ALM25,PDF p.164,PP&E only
+almarai,2024,ebit,2995361000,ALM25,PDF p.159,Operating profit as reported
+almarai,2024,equity,18791132000,ALM25,PDF p.157,Including non-controlling interests
+almarai,2024,finance_cost,712907000,ALM25,PDF p.204,Gross interest before income and capitalisation
+almarai,2024,gross_profit,6664052000,ALM25,PDF p.159,As printed
+almarai,2024,interest_paid_fin,650759000,ALM25,PDF p.166,Interest classified as financing
+almarai,2024,inventories,5684420000,ALM25,PDF p.156,
+almarai,2024,long_term_debt,9297946000,ALM25,PDF p.157,Includes lease liabilities (IFRS 16)
+almarai,2024,nci,396000,ALM25,PDF p.157,
+almarai,2024,net_income,2313667000,ALM25,PDF p.159,Including non-controlling interests
+almarai,2024,ppe,22750342000,ALM25,PDF p.156,Excludes right-of-use and biological assets
+almarai,2024,receivables,2421526000,ALM25,PDF p.156,"Trade receivables, prepayments and other receivables"
+almarai,2024,retained_earnings,7673972000,ALM25,PDF p.157,
+almarai,2024,revenue,20979512000,ALM25,PDF p.159,
+almarai,2024,sga,3502067000,ALM25,PDF p.159,Selling and distribution + general and administration
+almarai,2024,short_term_debt,1369843000,ALM25,PDF p.158,Includes overdraft and lease liabilities
+almarai,2024,total_assets,35567960000,ALM25,PDF p.156,
+almarai,2024,total_liabilities,16776828000,ALM25,PDF p.158,
+mawashi,2020,capex,17784007,MAW21,PDF p.12,"Property, plant and equipment"
+mawashi,2020,cash,1777062,MAW21,PDF p.8,
+mawashi,2020,cfo,3792387,MAW21,PDF p.12,
+mawashi,2020,cogs,54670547,MAW21,PDF p.9,Reported as operating costs; includes depreciation
+mawashi,2020,current_assets,26305448,MAW21,PDF p.8,
+mawashi,2020,current_liabilities,18928505,MAW21,PDF p.8,
+mawashi,2020,dep_total,4181127,MAW21,PDF p.12,Includes right-of-use depreciation
+mawashi,2020,depreciation,3745470,MAW21,PDF p.38,"PP&E only, note 7"
+mawashi,2020,ebit,604017,MAW21,PDF p.9,Operating profit as reported
+mawashi,2020,equity,41291979,MAW21,PDF p.8,
+mawashi,2020,finance_cost,561229,MAW21,PDF p.9,
+mawashi,2020,gross_profit,5889568,MAW21,PDF p.9,As printed
+mawashi,2020,interest_paid_fin,0,MAW21,PDF p.12,None: bank interest is inside operating cash flow in this report
+mawashi,2020,inventories,7564452,MAW21,PDF p.8,
+mawashi,2020,long_term_debt,6184888,MAW21,PDF p.8,Includes lease liabilities (IFRS 16)
+mawashi,2020,net_income,966120,MAW21,PDF p.12,
+mawashi,2020,ppe,37881803,MAW21,PDF p.8,Excludes right-of-use assets
+mawashi,2020,receivables,14536582,MAW21,PDF p.8,Trade and other receivables
+mawashi,2020,retained_earnings,-135038,MAW21,PDF p.8,Accumulated losses
+mawashi,2020,revenue,60560115,MAW21,PDF p.9,
+mawashi,2020,sga,6182733,MAW21,PDF p.9,Marketing + general and administrative
+mawashi,2020,short_term_debt,12141284,MAW21,PDF p.8,Includes overdraft and lease liabilities
+mawashi,2020,total_assets,67801996,MAW21,PDF p.8,
+mawashi,2020,total_liabilities,26510017,MAW21,PDF p.8,
+mawashi,2021,capex,1313201,MAW22,PDF p.12,"Property, plant and equipment"
+mawashi,2021,cash,5265765,MAW22,PDF p.8,
+mawashi,2021,cfo,-449839,MAW22,PDF p.12,
+mawashi,2021,cogs,48412664,MAW22,PDF p.9,Reported as operating costs; includes depreciation
+mawashi,2021,current_assets,24188833,MAW22,PDF p.8,
+mawashi,2021,current_liabilities,8165346,MAW22,PDF p.8,
+mawashi,2021,dep_total,4525250,MAW22,PDF p.12,Includes right-of-use depreciation
+mawashi,2021,depreciation,4119217,MAW22,PDF p.39,"PP&E only, note 7"
+mawashi,2021,ebit,-5812255,MAW22,PDF p.9,Operating profit as reported
+mawashi,2021,equity,34829357,MAW22,PDF p.8,
+mawashi,2021,finance_cost,741867,MAW22,PDF p.9,
+mawashi,2021,gross_profit,2829170,MAW22,PDF p.9,As printed
+mawashi,2021,interest_paid_fin,0,MAW22,PDF p.12,None: bank interest is inside operating cash flow in this report
+mawashi,2021,inventories,6516834,MAW22,PDF p.8,
+mawashi,2021,long_term_debt,17589781,MAW22,PDF p.8,Includes lease liabilities (IFRS 16)
+mawashi,2021,net_income,-6463537,MAW22,PDF p.12,
+mawashi,2021,ppe,34975954,MAW22,PDF p.8,Excludes right-of-use assets
+mawashi,2021,receivables,12100284,MAW22,PDF p.8,Trade and other receivables
+mawashi,2021,retained_earnings,-6598575,MAW22,PDF p.8,Accumulated losses
+mawashi,2021,revenue,51241834,MAW22,PDF p.9,
+mawashi,2021,sga,6077969,MAW22,PDF p.9,Marketing + general and administrative
+mawashi,2021,short_term_debt,3357570,MAW22,PDF p.8,Includes overdraft and lease liabilities
+mawashi,2021,total_assets,61983689,MAW22,PDF p.8,
+mawashi,2021,total_liabilities,27154332,MAW22,PDF p.8,
+mawashi,2022,capex,4329981,MAW23,PDF p.12,"Property, plant and equipment"
+mawashi,2022,cash,3063379,MAW23,PDF p.8,
+mawashi,2022,cfo,138612,MAW23,PDF p.12,
+mawashi,2022,cogs,38948446,MAW23,PDF p.9,Reported as operating costs; includes depreciation
+mawashi,2022,current_assets,20917007,MAW23,PDF p.8,
+mawashi,2022,current_liabilities,10913328,MAW23,PDF p.8,
+mawashi,2022,dep_total,4059982,MAW23,PDF p.12,Includes right-of-use depreciation
+mawashi,2022,depreciation,3657444,MAW23,PDF p.39,"PP&E only, note 7"
+mawashi,2022,ebit,-3737291,MAW23,PDF p.9,Operating profit as reported
+mawashi,2022,equity,30365838,MAW23,PDF p.8,
+mawashi,2022,finance_cost,793951,MAW23,PDF p.9,
+mawashi,2022,gross_profit,3175068,MAW23,PDF p.9,As printed
+mawashi,2022,interest_paid_fin,718360,MAW23,PDF p.12,Loan and overdraft interest classified as financing
+mawashi,2022,inventories,7351274,MAW23,PDF p.8,
+mawashi,2022,long_term_debt,16184639,MAW23,PDF p.8,Includes lease liabilities (IFRS 16)
+mawashi,2022,net_income,-4388820,MAW23,PDF p.12,
+mawashi,2022,ppe,35541399,MAW23,PDF p.8,Excludes right-of-use assets
+mawashi,2022,receivables,10502354,MAW23,PDF p.8,Trade and other receivables
+mawashi,2022,retained_earnings,-10987395,MAW23,PDF p.8,Accumulated losses
+mawashi,2022,revenue,42123514,MAW23,PDF p.9,
+mawashi,2022,sga,6512361,MAW23,PDF p.9,Marketing + general and administrative
+mawashi,2022,short_term_debt,7029745,MAW23,PDF p.8,Includes overdraft and lease liabilities
+mawashi,2022,total_assets,58863043,MAW23,PDF p.8,
+mawashi,2022,total_liabilities,28497205,MAW23,PDF p.8,
+mawashi,2023,capex,3000836,MAW24,PDF p.12,"Property, plant and equipment"
+mawashi,2023,cash,2513507,MAW24,PDF p.8,
+mawashi,2023,cfo,8077505,MAW24,PDF p.12,
+mawashi,2023,cogs,38196492,MAW24,PDF p.9,Reported as operating costs; includes depreciation
+mawashi,2023,current_assets,18669478,MAW24,PDF p.8,
+mawashi,2023,current_liabilities,8293203,MAW24,PDF p.8,
+mawashi,2023,dep_total,4718675,MAW24,PDF p.12,Includes right-of-use depreciation
+mawashi,2023,depreciation,4307997,MAW24,PDF p.40,"PP&E only, note 7"
+mawashi,2023,ebit,758386,MAW24,PDF p.9,Operating profit as reported
+mawashi,2023,equity,30652573,MAW24,PDF p.8,
+mawashi,2023,finance_cost,919772,MAW24,PDF p.9,
+mawashi,2023,gross_profit,8034089,MAW24,PDF p.9,As printed
+mawashi,2023,interest_paid_fin,820388,MAW24,PDF p.12,Loan and overdraft interest classified as financing
+mawashi,2023,inventories,5403031,MAW24,PDF p.8,
+mawashi,2023,long_term_debt,14608357,MAW24,PDF p.8,Includes lease liabilities (IFRS 16)
+mawashi,2023,net_income,118274,MAW24,PDF p.12,
+mawashi,2023,ppe,34230657,MAW24,PDF p.8,Excludes right-of-use assets
+mawashi,2023,receivables,10752940,MAW24,PDF p.8,Trade and other receivables
+mawashi,2023,retained_earnings,-10869121,MAW24,PDF p.8,Accumulated losses
+mawashi,2023,revenue,46230581,MAW24,PDF p.9,
+mawashi,2023,sga,6779051,MAW24,PDF p.9,Marketing + general and administrative
+mawashi,2023,short_term_debt,3869125,MAW24,PDF p.8,Includes overdraft and lease liabilities
+mawashi,2023,total_assets,55152256,MAW24,PDF p.8,
+mawashi,2023,total_liabilities,24499683,MAW24,PDF p.8,
+mawashi,2024,capex,7271582,MAW25,PDF p.13,"Property, plant and equipment"
+mawashi,2024,cash,2341108,MAW25,PDF p.9,
+mawashi,2024,cfo,6297524,MAW25,PDF p.13,
+mawashi,2024,cogs,41538256,MAW25,PDF p.10,Reported as operating costs; includes depreciation
+mawashi,2024,current_assets,17272418,MAW25,PDF p.9,"Includes KD 4,909,058 vessel held for sale"
+mawashi,2024,current_liabilities,16269909,MAW25,PDF p.9,
+mawashi,2024,dep_total,4998160,MAW25,PDF p.13,Includes right-of-use depreciation
+mawashi,2024,depreciation,4569013,MAW25,PDF p.43,"PP&E only, note 7"
+mawashi,2024,ebit,-4243242,MAW25,PDF p.10,Operating profit as reported
+mawashi,2024,equity,25545375,MAW25,PDF p.9,
+mawashi,2024,finance_cost,736572,MAW25,PDF p.10,
+mawashi,2024,gross_profit,3583164,MAW25,PDF p.10,As printed
+mawashi,2024,interest_paid_fin,624462,MAW25,PDF p.13,Loan and overdraft interest classified as financing
+mawashi,2024,inventories,3870517,MAW25,PDF p.9,
+mawashi,2024,long_term_debt,12534740,MAW25,PDF p.9,Includes lease liabilities (IFRS 16)
+mawashi,2024,net_income,-4987764,MAW25,PDF p.13,
+mawashi,2024,ppe,36802652,MAW25,PDF p.9,Excludes right-of-use assets
+mawashi,2024,receivables,11060793,MAW25,PDF p.9,Trade and other receivables
+mawashi,2024,retained_earnings,-15856885,MAW25,PDF p.9,Accumulated losses
+mawashi,2024,revenue,45121420,MAW25,PDF p.10,
+mawashi,2024,sga,7262657,MAW25,PDF p.10,Marketing + general and administrative
+mawashi,2024,short_term_debt,7450821,MAW25,PDF p.9,Includes overdraft and lease liabilities
+mawashi,2024,total_assets,55938920,MAW25,PDF p.9,
+mawashi,2024,total_liabilities,30393545,MAW25,PDF p.9,
+tyson,2021,capex,1209000000,TSN22,PDF p.50,"Property, plant and equipment"
+tyson,2021,cash,2507000000,TSN22,PDF p.48,
+tyson,2021,cfo,3840000000,TSN22,PDF p.50,Interest paid is inside operating cash flow (US GAAP)
+tyson,2021,cogs,40523000000,TSN22,PDF p.46,
+tyson,2021,current_assets,9822000000,TSN22,PDF p.48,
+tyson,2021,current_liabilities,6325000000,TSN22,PDF p.48,
+tyson,2021,dep_total,1214000000,TSN22,PDF p.50,
+tyson,2021,depreciation,934000000,TSN22,PDF p.50,
+tyson,2021,ebit,4396000000,TSN22,PDF p.46,Operating income as reported
+tyson,2021,equity,17854000000,TSN22,PDF p.48,Including non-controlling interests
+tyson,2021,finance_cost,428000000,TSN22,PDF p.46,
+tyson,2021,gross_profit,6526000000,TSN22,PDF p.46,As printed
+tyson,2021,interest_paid_fin,0,TSN22,PDF p.50,None: interest is already inside operating cash flow
+tyson,2021,inventories,4382000000,TSN22,PDF p.48,
+tyson,2021,long_term_debt,8281000000,TSN22,PDF p.48,Excludes operating leases (US GAAP)
+tyson,2021,nci,131000000,TSN22,PDF p.48,
+tyson,2021,net_income,3060000000,TSN22,PDF p.46,Including non-controlling interests
+tyson,2021,ppe,7837000000,TSN22,PDF p.48,
+tyson,2021,receivables,2400000000,TSN22,PDF p.48,"Trade receivables, net"
+tyson,2021,retained_earnings,17502000000,TSN22,PDF p.48,
+tyson,2021,revenue,47049000000,TSN22,PDF p.46,Net of legal contingency accruals
+tyson,2021,sga,2130000000,TSN22,PDF p.46,
+tyson,2021,short_term_debt,1067000000,TSN22,PDF p.48,Excludes operating leases (US GAAP)
+tyson,2021,total_assets,36309000000,TSN22,PDF p.48,
+tyson,2021,total_liabilities,18455000000,TSN22,PDF p.48,Calculated: total assets less total equity (no subtotal printed)
+tyson,2022,capex,1887000000,TSN23,PDF p.52,"Property, plant and equipment"
+tyson,2022,cash,1031000000,TSN23,PDF p.50,
+tyson,2022,cfo,2687000000,TSN23,PDF p.52,Interest paid is inside operating cash flow (US GAAP)
+tyson,2022,cogs,46614000000,TSN23,PDF p.48,
+tyson,2022,current_assets,9630000000,TSN23,PDF p.50,
+tyson,2022,current_liabilities,5313000000,TSN23,PDF p.50,
+tyson,2022,dep_total,1202000000,TSN23,PDF p.52,
+tyson,2022,depreciation,945000000,TSN23,PDF p.52,
+tyson,2022,ebit,4410000000,TSN23,PDF p.48,Operating income as reported
+tyson,2022,equity,19811000000,TSN23,PDF p.50,Including non-controlling interests
+tyson,2022,finance_cost,365000000,TSN23,PDF p.48,
+tyson,2022,gross_profit,6668000000,TSN23,PDF p.48,As printed
+tyson,2022,interest_paid_fin,0,TSN23,PDF p.52,None: interest is already inside operating cash flow
+tyson,2022,inventories,5514000000,TSN23,PDF p.50,
+tyson,2022,long_term_debt,7862000000,TSN23,PDF p.50,Excludes operating leases (US GAAP)
+tyson,2022,nci,109000000,TSN23,PDF p.50,
+tyson,2022,net_income,3249000000,TSN23,PDF p.48,Including non-controlling interests
+tyson,2022,ppe,8685000000,TSN23,PDF p.50,
+tyson,2022,receivables,2577000000,TSN23,PDF p.50,"Trade receivables, net"
+tyson,2022,retained_earnings,20084000000,TSN23,PDF p.50,
+tyson,2022,revenue,53282000000,TSN23,PDF p.48,Net of legal contingency accruals
+tyson,2022,sga,2258000000,TSN23,PDF p.48,
+tyson,2022,short_term_debt,459000000,TSN23,PDF p.50,Excludes operating leases (US GAAP)
+tyson,2022,total_assets,36821000000,TSN23,PDF p.50,
+tyson,2022,total_liabilities,17010000000,TSN23,PDF p.50,Calculated: total assets less total equity (no subtotal printed)
+tyson,2024,capex,1132000000,TSN25,PDF p.49,"Property, plant and equipment"
+tyson,2024,cash,1717000000,TSN25,PDF p.47,
+tyson,2024,cfo,2590000000,TSN25,PDF p.49,Interest paid is inside operating cash flow (US GAAP)
+tyson,2024,cogs,49682000000,TSN25,PDF p.45,
+tyson,2024,current_assets,9751000000,TSN25,PDF p.47,
+tyson,2024,current_liabilities,4787000000,TSN25,PDF p.47,
+tyson,2024,dep_total,1400000000,TSN25,PDF p.49,
+tyson,2024,depreciation,1159000000,TSN25,PDF p.49,
+tyson,2024,ebit,1409000000,TSN25,PDF p.45,Operating income as reported
+tyson,2024,equity,18514000000,TSN25,PDF p.47,Including non-controlling interests
+tyson,2024,finance_cost,481000000,TSN25,PDF p.45,
+tyson,2024,gross_profit,3627000000,TSN25,PDF p.45,As printed
+tyson,2024,interest_paid_fin,0,TSN25,PDF p.49,None: interest is already inside operating cash flow
+tyson,2024,inventories,5195000000,TSN25,PDF p.47,
+tyson,2024,long_term_debt,9713000000,TSN25,PDF p.47,Excludes operating leases (US GAAP)
+tyson,2024,nci,124000000,TSN25,PDF p.47,
+tyson,2024,net_income,822000000,TSN25,PDF p.45,Including non-controlling interests
+tyson,2024,ppe,9442000000,TSN25,PDF p.47,
+tyson,2024,receivables,2406000000,TSN25,PDF p.47,"Trade receivables, net"
+tyson,2024,retained_earnings,18873000000,TSN25,PDF p.47,
+tyson,2024,revenue,53309000000,TSN25,PDF p.45,Net of legal contingency accruals
+tyson,2024,sga,2218000000,TSN25,PDF p.45,
+tyson,2024,short_term_debt,74000000,TSN25,PDF p.47,Excludes operating leases (US GAAP)
+tyson,2024,total_assets,37100000000,TSN25,PDF p.47,
+tyson,2024,total_liabilities,18586000000,TSN25,PDF p.47,Calculated: total assets less total equity (no subtotal printed)
+tyson,2025,capex,978000000,TSN26,PDF p.52,"Property, plant and equipment"
+tyson,2025,cash,1229000000,TSN26,PDF p.50,
+tyson,2025,cfo,2155000000,TSN26,PDF p.52,Interest paid is inside operating cash flow (US GAAP)
+tyson,2025,cogs,50879000000,TSN26,PDF p.48,
+tyson,2025,current_assets,9916000000,TSN26,PDF p.50,
+tyson,2025,current_liabilities,6389000000,TSN26,PDF p.50,
+tyson,2025,dep_total,1361000000,TSN26,PDF p.52,
+tyson,2025,depreciation,1093000000,TSN26,PDF p.52,
+tyson,2025,ebit,1098000000,TSN26,PDF p.48,Operating income as reported
+tyson,2025,equity,18227000000,TSN26,PDF p.50,Including non-controlling interests
+tyson,2025,finance_cost,449000000,TSN26,PDF p.48,
+tyson,2025,gross_profit,3562000000,TSN26,PDF p.48,As printed
+tyson,2025,interest_paid_fin,0,TSN26,PDF p.52,None: interest is already inside operating cash flow
+tyson,2025,inventories,5681000000,TSN26,PDF p.50,
+tyson,2025,long_term_debt,7921000000,TSN26,PDF p.50,Excludes operating leases (US GAAP)
+tyson,2025,nci,142000000,TSN26,PDF p.50,
+tyson,2025,net_income,507000000,TSN26,PDF p.48,Including non-controlling interests
+tyson,2025,ppe,9204000000,TSN26,PDF p.50,
+tyson,2025,receivables,2524000000,TSN26,PDF p.50,"Trade receivables, net"
+tyson,2025,retained_earnings,18647000000,TSN26,PDF p.50,
+tyson,2025,revenue,54441000000,TSN26,PDF p.48,Net of legal contingency accruals
+tyson,2025,sga,2121000000,TSN26,PDF p.48,
+tyson,2025,short_term_debt,909000000,TSN26,PDF p.50,Excludes operating leases (US GAAP)
+tyson,2025,total_assets,36658000000,TSN26,PDF p.50,
+tyson,2025,total_liabilities,18431000000,TSN26,PDF p.50,Calculated: total assets less total equity (no subtotal printed)

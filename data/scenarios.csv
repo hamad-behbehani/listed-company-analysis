@@ -1,0 +1,13 @@
+company_id,name,growth,ebit_margin,tax,capex_pct,dep_pct,nwc_pct,wacc_spread,terminal_growth,rationale
+mawashi,Pessimistic,-0.05,-0.02,0.045,0.07,0.065,0.10,0.015,0.015,"Revenue keeps shrinking and the business stays slightly loss-making. 9M 2026 revenue fell 32% (MAW26Q3, PDF p.12)."
+mawashi,Base,0.02,0.03,0.045,0.065,0.06,0.10,0,0.02,"Livestock volumes stabilise and EBIT margin reaches 3%, above the 1.6% earned in the best year since 2020 (FY2023). A recovery is assumed, not observed."
+mawashi,Optimistic,0.06,0.06,0.045,0.065,0.06,0.10,-0.01,0.025,"Supply normalises, idle-vessel cost disappears and the restaurant and food units stop losing money."
+almarai,Pessimistic,0.03,0.12,0.054,0.095,0.075,0.10,0.01,0.015,"Poultry price competition and input costs push the margin to its five-year low (12.2% in FY2022) and capex stays elevated."
+almarai,Base,0.055,0.14,0.054,0.085,0.075,0.10,0,0.02,"Growth near the FY2025 rate (5.2%), flat margin, and capex falling from 23% of revenue to 8.5% once the expansion programme ends."
+almarai,Optimistic,0.075,0.155,0.054,0.08,0.075,0.10,-0.005,0.025,"New poultry and beverage capacity fills quickly with better fixed-cost absorption."
+agthia,Pessimistic,0.015,0.045,0.25,0.04,0.035,0.10,0.015,0.015,"Margin stays at the FY2025 level. Underlying 9M 2026 EBITDA was still falling (AGT26Q3, PDF p.3)."
+agthia,Base,0.04,0.07,0.20,0.04,0.035,0.10,0,0.02,"Partial recovery: below the 8.1% five-year average margin because Snacks made a segment loss in FY2025."
+agthia,Optimistic,0.07,0.095,0.18,0.04,0.035,0.10,-0.01,0.025,"Margin returns close to the FY2023 peak of 10.2% and Snacks recovers."
+tyson,Pessimistic,0.01,0.025,0.24,0.022,0.021,0.05,0.01,0.015,"Cattle supply stays short and beef losses continue."
+tyson,Base,0.02,0.04,0.24,0.022,0.021,0.05,0,0.02,"Above the five-year average margin of 2.8%, since that period includes goodwill impairments and large legal accruals."
+tyson,Optimistic,0.03,0.055,0.24,0.022,0.021,0.05,-0.005,0.025,"Herd rebuilding brings the beef segment back to profit."

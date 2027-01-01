@@ -1,0 +1,8 @@
+key,value,as_of,url,note
+us10y,0.0521,2026-12-31,https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026,US 10-year Treasury yield; used for all four because SAR and AED are pegged to the dollar and KWD tracks a dollar-heavy basket
+beta_u,0.47,2026-01-05,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html,Damodaran: US food processing unlevered beta corrected for cash
+erp_kuwait,0.0514,2026-01-05,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html,Damodaran total equity risk premium
+erp_ksa,0.0501,2026-01-05,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html,Damodaran total equity risk premium
+erp_uae,0.0487,2026-01-05,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html,Damodaran total equity risk premium
+erp_egypt,0.1394,2026-01-05,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html,Damodaran total equity risk premium
+erp_us,0.0446,2026-01-05,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html,Damodaran total equity risk premium

@@ -1,0 +1,114 @@
+{
+ "mawashi": {
+  "base_year": 2025,
+  "shares": 209213192,
+  "shares_source": [
+   "MAW25",
+   "Weighted shares outstanding, excluding treasury shares, PDF p.55"
+  ],
+  "price": 0.159,
+  "price_date": "2026-12-31",
+  "price_url": "https://stockanalysis.com/quote/kwse/CATTL/history/",
+  "erp_weights": {
+   "erp_kuwait": 1.0
+  },
+  "base_margin_addback": 3302000,
+  "base_margin_addback_note": "Non-cash impairment of the Food Division, KD 3.302m (MAW25, PDF p.44), removed from the starting margin.",
+  "company_rates": [
+   0.112
+  ],
+  "company_rate_note": "Al Mawashi used 11.2% in its FY2025 impairment test of the marine unit (MAW25, PDF p.44).",
+  "net_debt_items": [
+   [
+    "Bank borrowing, non-current",
+    9100000
+   ],
+   [
+    "Bank borrowing, current",
+    1923237
+   ],
+   [
+    "Bank overdraft",
+    3471
+   ],
+   [
+    "Lease liabilities, non-current",
+    510631
+   ],
+   [
+    "Lease liabilities, current",
+    193367
+   ],
+   [
+    "Cash and bank balances",
+    -7744006
+   ]
+  ],
+  "net_debt_source": [
+   "MAW26Q3",
+   "PDF p.5"
+  ],
+  "net_debt_note": "Reported net debt at 30 September 2026. It already includes the cash from the vessel sale (KD 5.51m) and the subsidy (KD 5.45m), so neither is added again. Net debt was KD 21.45m at 31 December 2025."
+ },
+ "almarai": {
+  "base_year": 2025,
+  "shares": 1000000000,
+  "shares_source": [
+   "ALM25",
+   "PDF p.30"
+  ],
+  "price": 39.8,
+  "price_date": "2026-12-31",
+  "price_url": "https://www.investing.com/equities/almarai-co.",
+  "erp_weights": {
+   "erp_ksa": 1.0
+  },
+  "company_rates": [
+   0.07,
+   0.15
+  ],
+  "company_rate_note": "Almarai used pre-tax rates of 7.0% to 15.0% in its FY2025 impairment tests (ALM25, PDF p.187).",
+  "dated_check": {
+   "rf": 0.0418,
+   "price": 43.26,
+   "label": "31 December 2025 inputs: US 10-year yield 4.18% and share price SAR 43.26 (ALM25, PDF p.30)"
+  }
+ },
+ "agthia": {
+  "base_year": 2025,
+  "shares": 831156000,
+  "shares_source": [
+   "AGT25",
+   "Share capital AED 831.156m at AED 1 par, PDF p.9"
+  ],
+  "price": 3.25,
+  "price_date": "2026-12-31",
+  "price_url": "https://uk.marketscreener.com/quote/stock/AGTHIA-GROUP-9059498/",
+  "erp_weights": {
+   "erp_uae": 0.8,
+   "erp_egypt": 0.2
+  },
+  "erp_note": "The company does not give revenue by country in the filings read. Egypt carries 40% of goodwill (AGT25, PDF p.38) and the segments that hold it are about half of revenue (PDF p.58), so 20% is used. This is a judgement.",
+  "company_rates": [
+   0.097,
+   0.17
+  ],
+  "company_rate_note": "Agthia used 9.7% to 17.0% in its FY2025 goodwill tests, depending on the unit (AGT25, PDF p.38)."
+ },
+ "tyson": {
+  "base_year": 2026,
+  "shares": 344530166,
+  "shares_source": [
+   "TSN26",
+   "Class A plus Class B, PDF p.2"
+  ],
+  "price": 64.2,
+  "price_date": "2026-12-31",
+  "price_url": "https://stockanalysis.com/stocks/TSN/",
+  "erp_weights": {
+   "erp_us": 1.0
+  },
+  "company_rates": [],
+  "company_rate_note": "Tyson's rate was not found in the FY2026 10-K."
+ }
+}
