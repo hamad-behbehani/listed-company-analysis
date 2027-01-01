@@ -53,7 +53,7 @@ Audit-style analysis of listed food companies, built from official filings: **Al
 | Almarai: Company's own rate, 7.0% | 7.0% | 42.71 | 39.80 | +7% | Within range | Strong |
 | Almarai: Company's own rate, 15.0% | 15.0% | 5.22 | 39.80 | -87% | Above range | Strong |
 | Almarai: 31 December 2025 inputs: US 10-year yield 4.18% and share price SAR 43.26 (ALM25, PDF p.30) | 6.9% | 44.11 | 43.26 | +2% | Within range | Strong |
-| Agthia: CAPM, main case | 7.8% | 3.24 | 3.25 | -0% | Within range | Needs follow-up |
+| Agthia: CAPM, main case | 7.8% | 3.24 | 3.25 | -0.3% | Within range | Needs follow-up |
 | Agthia: Company's own rate, 9.7% | 9.7% | 1.93 | 3.25 | -41% | Within range | Needs follow-up |
 | Agthia: Company's own rate, 17.0% | 17.0% | -0.01 | 3.25 | -100% | Above range | Needs follow-up |
 | Tyson (comparator): CAPM, main case | 6.8% | 76.45 | 64.20 | +19% | Within range | Needs follow-up |

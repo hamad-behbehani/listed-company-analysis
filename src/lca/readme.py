@@ -20,7 +20,7 @@ def tables(res):
           row("**Price check**", lambda c: f"**{c['valuation']['price_check']['position']}**"), row("Base value against price", lambda c: f"{c['valuation']['price_check']['base_vs_price']:+.1%}")]
     b = ["| Case | WACC | Base value | Price | Base against price | Price check | Company verdict |", "|---|---|---|---|---|---|---|"]
     for n, c in zip(NAMES, cs):
-        b += [f"| {n}: {x['label']} | {x['wacc']:.1%} | {x['value']:.{d(c)}f} | {x['price']:.{d(c)}f} | {x['base_vs_price']:+.0%} | {x['position']} | {x['verdict']} |" for x in c["alternatives"]]
+        b += [f"| {n}: {x['label']} | {x['wacc']:.1%} | {x['value']:.{d(c)}f} | {x['price']:.{d(c)}f} | {x['base_vs_price']:+.{1 if abs(x['base_vs_price']) < .01 else 0}%} | {x['position']} | {x['verdict']} |" for x in c["alternatives"]]
     return {"results": "\n".join(a), "rates": "\n".join(b)}
 
 

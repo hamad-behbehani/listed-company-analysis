@@ -35,7 +35,7 @@ def one(res, cid, folder, size):
     s = {k: x["per_share"] for k, x in v["scenarios"].items()}
     el = [P(e(i["name"]), PS("h", parent=BODY, fontName="Times-Bold", fontSize=17, leading=20)),
           P(e(f"{i['exchange']}: {i['ticker']}  |  {i['gaap']}  |  FY{y}  |  Audit-style review from public filings"), SMALL), Spacer(1, 5),
-          P(f"<b>Company verdict: {c['verdict']} ({c['total']:.0f}/100).</b> {e(text[cid])}<br/><b>Price check: {v['price_check']['position'].lower()}.</b> The base DCF value is {abs(v['price_check']['base_vs_price']):.0%} {'above' if v['price_check']['base_vs_price'] > 0 else 'below'} the share price. This does not affect the verdict.", PS("c", parent=BODY, fontSize=10, leading=13)), Spacer(1, 6)]
+          P(f"<b>Company verdict: {c['verdict']} ({c['total']:.0f}/100).</b> {e(text[cid])}<br/><b>Price check: {v['price_check']['position'].lower()}.</b> The base DCF value is {abs(v['price_check']['base_vs_price']):.{1 if abs(v['price_check']['base_vs_price']) < .01 else 0}%} {'above' if v['price_check']['base_vs_price'] > 0 else 'below'} the share price. This does not affect the verdict.", PS("c", parent=BODY, fontSize=10, leading=13)), Spacer(1, 6)]
     kv = [["Beneish M-Score", fmt(m["m_score"])], ["Altman Z''", fmt(m["z_score"])], ["EBIT margin", fmt(m["ebit_margin"], "%")],
           ["Current ratio", fmt(m["current_ratio"])], ["Interest cover", fmt(m["interest_cover"])],
           ["Net debt / EBITDA", "EBITDA below 0" if m["net_debt_ebitda"] is None else fmt(m["net_debt_ebitda"])],
